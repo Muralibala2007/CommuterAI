@@ -1,5 +1,5 @@
 {
- "date": "2026-11-17",
+ "date": "2026-12-04",
  "routes": [
   {
    "id": "home-office",
@@ -11,58 +11,53 @@
     {
      "mode": "two_wheeler",
      "label": "Bike",
-     "minutes": 40,
+     "minutes": 47,
      "no_traffic_minutes": 43,
-     "delay_minutes": 0,
+     "delay_minutes": 4,
      "km": 20.8,
      "steps": []
     },
     {
      "mode": "drive",
      "label": "Car",
-     "minutes": 45,
+     "minutes": 56,
      "no_traffic_minutes": 42,
-     "delay_minutes": 3,
+     "delay_minutes": 14,
      "km": 23.5,
      "steps": []
     },
     {
      "mode": "transit",
      "label": "Bus / Train (option 1)",
-     "minutes": 112,
-     "no_traffic_minutes": 112,
+     "minutes": 86,
+     "no_traffic_minutes": 86,
      "delay_minutes": 0,
-     "km": 25.9,
+     "km": 25.5,
      "steps": [
       {
        "type": "walk",
-       "text": "Walk 4 min",
+       "text": "Walk 2 min",
        "depart": ""
-      },
-      {
-       "type": "bus",
-       "text": "Bus 57AC from Gavdevi Mandir (Thane) to Swami Vivekanand Chowk (Thane) (2 stops) toward Mira Road",
-       "depart": "2026-11-17T07:35:00Z"
       },
       {
        "type": "walk",
-       "text": "Walk 4 min",
+       "text": "Walk 3 min",
        "depart": ""
       },
       {
        "type": "bus",
-       "text": "Bus A-492 from Anand Nagar or Kopri to Kanjur Marg Village (Eeh) (6 stops) toward Majas Depot",
-       "depart": "2026-11-17T07:45:41Z"
+       "text": "Bus 60AC from Thane (W) to Income Tax Office (4 stops) toward Borivali",
+       "depart": "2026-12-04T13:40:00Z"
       },
       {
        "type": "bus",
-       "text": "Bus A-373 from Kanjur Marg Village (Eeh) to Amar Mahal (16 stops) toward Mahul Village",
-       "depart": "2026-11-17T08:16:33Z"
+       "text": "Bus A-491 from Marathon Chowk (Teen Hath Naka) to Amar Mahal (11 stops) toward Rani Laxmibai Chowk (Sion)",
+       "depart": "2026-12-04T13:52:13Z"
       },
       {
        "type": "bus",
        "text": "Bus A-371 from Amar Mahal to Citi Bank (BKC) (7 stops) toward Bandra Railway Terminus",
-       "depart": "2026-11-17T08:56:11Z"
+       "depart": "2026-12-04T14:34:11Z"
       },
       {
        "type": "walk",
@@ -74,25 +69,35 @@
     {
      "mode": "transit",
      "label": "Bus / Train (option 3)",
-     "minutes": 113,
-     "no_traffic_minutes": 113,
+     "minutes": 117,
+     "no_traffic_minutes": 117,
      "delay_minutes": 0,
-     "km": 21.7,
+     "km": 25.5,
      "steps": [
       {
-       "type": "bus",
-       "text": "Bus 23 from Thane Railway Station to Teen Hath Naka (7 stops) toward Lokmanya Nagar",
-       "depart": "2026-11-17T07:50:05Z"
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
       },
       {
        "type": "bus",
-       "text": "Bus 496 LTD from Marathon Chowk (Teen Hath Naka) to Dr.K.B.Hedgewar Chowk Bhandup Sonapur (11 stops) toward Agarkar Chowk (Andheri-E)",
-       "depart": "2026-11-17T08:02:00Z"
+       "text": "Bus 153 from Thane (W) to Income Tax Office (4 stops) toward Nagla Bundar",
+       "depart": "2026-12-04T13:45:00Z"
       },
       {
        "type": "bus",
-       "text": "Bus 303 from Dr.K.B.Hedgewar Chowk Bhandup Sonapur to Citi Bank (BKC) (35 stops) toward Bandra (E) Bus Station",
-       "depart": "2026-11-17T08:27:50Z"
+       "text": "Bus A-491 from Marathon Chowk (Teen Hath Naka) to Amar Mahal (11 stops) toward Rani Laxmibai Chowk (Sion)",
+       "depart": "2026-12-04T13:57:38Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus A-371 from Amar Mahal to Citi Bank (BKC) (7 stops) toward Bandra Railway Terminus",
+       "depart": "2026-12-04T15:11:32Z"
       },
       {
        "type": "walk",
@@ -104,25 +109,25 @@
     {
      "mode": "transit",
      "label": "Bus / Train (option 2)",
-     "minutes": 123,
-     "no_traffic_minutes": 123,
+     "minutes": 121,
+     "no_traffic_minutes": 121,
      "delay_minutes": 0,
-     "km": 22.7,
+     "km": 26.7,
      "steps": [
       {
        "type": "bus",
-       "text": "Bus 23 from Thane Railway Station to Forest Office (6 stops) toward Lokmanya Nagar",
-       "depart": "2026-11-17T07:40:05Z"
+       "text": "Bus A-700 from Thane Station (E) to Marathon Chowk (Teen Hath Naka) (5 stops) toward Magathane Depot",
+       "depart": "2026-12-04T13:38:00Z"
       },
       {
        "type": "bus",
-       "text": "Bus A-494 from Forest Office to Huma Cinema (Kanjurmarg-W) (21 stops) toward Ghatkopar Bus Station",
-       "depart": "2026-11-17T07:56:42Z"
+       "text": "Bus A-491 from Marathon Chowk (Teen Hath Naka) to Amar Mahal (11 stops) toward Rani Laxmibai Chowk (Sion)",
+       "depart": "2026-12-04T13:57:38Z"
       },
       {
        "type": "bus",
-       "text": "Bus 303 from Huma Cinema (Kanjurmarg-W) to Citi Bank (BKC) (24 stops) toward Bandra (E) Bus Station",
-       "depart": "2026-11-17T08:45:53Z"
+       "text": "Bus A-371 from Amar Mahal to Citi Bank (BKC) (7 stops) toward Bandra Railway Terminus",
+       "depart": "2026-12-04T15:11:32Z"
       },
       {
        "type": "walk",
@@ -139,7 +144,7 @@
     "to": "Dadar"
    },
    "weather": {
-    "temp_c": 33.0,
+    "temp_c": 28.1,
     "rain_mm": 0.0
    }
   },
@@ -153,26 +158,26 @@
     {
      "mode": "two_wheeler",
      "label": "Bike",
-     "minutes": 83,
+     "minutes": 96,
      "no_traffic_minutes": 89,
-     "delay_minutes": 0,
+     "delay_minutes": 7,
      "km": 40.2,
      "steps": []
     },
     {
      "mode": "drive",
      "label": "Car",
-     "minutes": 93,
-     "no_traffic_minutes": 90,
-     "delay_minutes": 3,
-     "km": 39.7,
+     "minutes": 108,
+     "no_traffic_minutes": 98,
+     "delay_minutes": 10,
+     "km": 46.3,
      "steps": []
     },
     {
      "mode": "transit",
      "label": "Bus / Train (option 1)",
-     "minutes": 163,
-     "no_traffic_minutes": 163,
+     "minutes": 158,
+     "no_traffic_minutes": 158,
      "delay_minutes": 0,
      "km": 40.9,
      "steps": [
@@ -199,22 +204,22 @@
       {
        "type": "bus",
        "text": "Bus 046 AC from Badlapur Fire Brigade Center to Turbhe Naka (53 stops) toward Vashi Railway Station-3",
-       "depart": "2026-11-17T13:30:00Z"
+       "depart": "2026-12-04T14:00:00Z"
       },
       {
        "type": "bus",
        "text": "Bus 020 AC from Turbhe Naka to Chhatrapati Shivaji Maharaj Chowk (5 stops) toward Nerul Sector 46& 48",
-       "depart": "2026-11-17T15:45:23Z"
+       "depart": "2026-12-04T16:10:23Z"
       }
      ]
     },
     {
      "mode": "transit",
      "label": "Bus / Train (option 2)",
-     "minutes": 164,
-     "no_traffic_minutes": 164,
+     "minutes": 159,
+     "no_traffic_minutes": 159,
      "delay_minutes": 0,
-     "km": 41.1,
+     "km": 40.9,
      "steps": [
       {
        "type": "walk",
@@ -238,28 +243,23 @@
       },
       {
        "type": "bus",
-       "text": "Bus 046 AC from Badlapur Fire Brigade Center to Turbhe Naka (53 stops) toward Vashi Railway Station-3",
-       "depart": "2026-11-17T14:00:00Z"
+       "text": "Bus 046 AC from Badlapur Fire Brigade Center to Turbhe Naka (53 stops) toward Vashi Cum Commercial Compkex",
+       "depart": "2026-12-04T14:04:00Z"
       },
       {
        "type": "bus",
-       "text": "Bus 125AC from Turbhe Naka to Nerul L.P. (4 stops) toward Kendriya Industrial Suraksha Bal (C.I.S.F)",
-       "depart": "2026-11-17T16:10:11Z"
-      },
-      {
-       "type": "walk",
-       "text": "Walk 6 min",
-       "depart": ""
+       "text": "Bus 020 AC from Turbhe Naka to Chhatrapati Shivaji Maharaj Chowk (5 stops) toward Nerul Sector 46& 48",
+       "depart": "2026-12-04T16:15:23Z"
       }
      ]
     },
     {
      "mode": "transit",
      "label": "Bus / Train (option 3)",
-     "minutes": 172,
-     "no_traffic_minutes": 172,
+     "minutes": 161,
+     "no_traffic_minutes": 161,
      "delay_minutes": 0,
-     "km": 40.6,
+     "km": 40.9,
      "steps": [
       {
        "type": "walk",
@@ -268,28 +268,28 @@
       },
       {
        "type": "walk",
-       "text": "Walk 7 min",
+       "text": "Walk 2 min",
        "depart": ""
-      },
-      {
-       "type": "walk",
-       "text": "Walk 4 min",
-       "depart": ""
-      },
-      {
-       "type": "bus",
-       "text": "Bus 046 AC from Veer Savarkar Chowk to CIDCO Water Supply (38 stops) toward Vashi Railway Station-3",
-       "depart": "2026-11-17T14:01:41Z"
-      },
-      {
-       "type": "bus",
-       "text": "Bus 061 AC from CIDCO Water Supply to Nerul L.P. (24 stops) toward Belapur Railway Station",
-       "depart": "2026-11-17T15:47:40Z"
       },
       {
        "type": "walk",
        "text": "Walk 6 min",
        "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 046 AC from Badlapur Fire Brigade Center to Turbhe Naka (53 stops) toward Vashi Cum Commercial Compkex",
+       "depart": "2026-12-04T14:04:00Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 017 from Turbhe Naka to Chhatrapati Shivaji Maharaj Chowk (5 stops) toward Nerul Railway Station (East)",
+       "depart": "2026-12-04T16:17:10Z"
       }
      ]
     }
@@ -298,10 +298,10 @@
    "trains": [],
    "train_pair": null,
    "weather": {
-    "temp_c": 33.4,
+    "temp_c": 29.3,
     "rain_mm": 0.0
    }
   }
  ],
- "generated_at": "2026-11-17T12:57+05:30"
+ "generated_at": "2026-12-04T19:01+05:30"
 }
