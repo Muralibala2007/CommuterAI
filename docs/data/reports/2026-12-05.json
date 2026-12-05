@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-05",
+ "routes": [
+  {
+   "id": "panvelkar-estate-greenford-badlapurchhat-5693",
+   "name": "Home to Airport",
+   "origin": "Panvelkar estate Greenford, Badlapur",
+   "destination": "Chhatrapati Shivaji maharaj International Airport, Andheri",
+   "depart_time": "10:30",
+   "options": [
+    {
+     "mode": "two_wheeler",
+     "label": "Bike",
+     "minutes": 124,
+     "no_traffic_minutes": 128,
+     "delay_minutes": 0,
+     "km": 54.0,
+     "steps": []
+    },
+    {
+     "mode": "drive",
+     "label": "Car",
+     "minutes": 146,
+     "no_traffic_minutes": 129,
+     "delay_minutes": 17,
+     "km": 53.6,
+     "steps": []
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 3)",
+     "minutes": 230,
+     "no_traffic_minutes": 230,
+     "delay_minutes": 0,
+     "km": 60.6,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 7 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 046 AC from Veer Savarkar Chowk to Mahape Junction (42 stops) toward Vashi Cum Commercial Compkex",
+       "depart": "2026-12-05T09:51:41Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 8 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 125AC from Millennium Business Park to Reliance Energy Training Centre (36 stops) toward Borivali",
+       "depart": "2026-12-05T11:47:28Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 9 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 6 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      },
+      {
+       "type": "metro",
+       "text": "Metro Line 3 from Aarey JVLR to CSMI Airport-T1 (6 stops) toward Cuffe Parade",
+       "depart": "2026-12-05T13:14:30Z"
+      }
+     ]
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 1)",
+     "minutes": 231,
+     "no_traffic_minutes": 231,
+     "delay_minutes": 0,
+     "km": 57.4,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 6 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 046 AC from Badlapur Fire Brigade Center to Mahape Junction (43 stops) toward Vashi Cum Commercial Compkex",
+       "depart": "2026-12-05T09:50:00Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 8 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 125AC from Millennium Business Park to Dr.Ambedkar Udyan or Powai (33 stops) toward Borivali",
+       "depart": "2026-12-05T11:47:28Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 382 LTD from Dr.Ambedkar Udyan or Powai to Chhatrapati Shivaji International Airport (Sahar) (14 stops) toward Sahar Cargo Complex",
+       "depart": "2026-12-05T13:02:15Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 6 min",
+       "depart": ""
+      }
+     ]
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 2)",
+     "minutes": 240,
+     "no_traffic_minutes": 240,
+     "delay_minutes": 0,
+     "km": 68.1,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 6 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 046 AC from Badlapur Fire Brigade Center to A P M C Market (58 stops) toward Vashi Cum Commercial Compkex",
+       "depart": "2026-12-05T09:50:00Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus A-505 from A P M C Market to Dharavi T Junction or Tapase Chowk (31 stops) toward Santacruz Depot",
+       "depart": "2026-12-05T12:07:32Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      },
+      {
+       "type": "metro",
+       "text": "Metro Line 3 from \u09a7\u09be\u09b0\u09be\u09ad\u09bf to CSMI Airport-T1 (4 stops) toward Aarey JVLR",
+       "depart": "2026-12-05T13:26:51Z"
+      }
+     ]
+    }
+   ],
+   "fastest": "Bike",
+   "trains": [],
+   "train_pair": null,
+   "weather": {
+    "temp_c": 31.8,
+    "rain_mm": 0.0
+   }
+  }
+ ],
+ "generated_at": "2026-12-05T12:31+05:30"
+}
