@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-09",
+ "routes": [
+  {
+   "id": "home-office",
+   "name": "Home to office",
+   "origin": "Thane Railway Station, Thane, Maharashtra",
+   "destination": "Bandra Kurla Complex, Mumbai",
+   "depart_time": "08:30",
+   "options": [
+    {
+     "mode": "two_wheeler",
+     "label": "Bike",
+     "minutes": 40,
+     "no_traffic_minutes": 44,
+     "delay_minutes": 0,
+     "km": 20.8,
+     "steps": []
+    },
+    {
+     "mode": "drive",
+     "label": "Car",
+     "minutes": 45,
+     "no_traffic_minutes": 44,
+     "delay_minutes": 1,
+     "km": 20.8,
+     "steps": []
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 1)",
+     "minutes": 80,
+     "no_traffic_minutes": 80,
+     "delay_minutes": 0,
+     "km": 21.4,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 126AC from Gavdevi Mandir (Thane) to MMRDA Grounds (28 stops) toward Reserve Bank of India",
+       "depart": "2026-12-09T11:00:00Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      }
+     ]
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 2)",
+     "minutes": 80,
+     "no_traffic_minutes": 80,
+     "delay_minutes": 0,
+     "km": 21.4,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 126AC from Gavdevi Mandir (Thane) to MMRDA Grounds (28 stops) toward Reserve Bank of India",
+       "depart": "2026-12-09T11:30:00Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      }
+     ]
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 3)",
+     "minutes": 114,
+     "no_traffic_minutes": 114,
+     "delay_minutes": 0,
+     "km": 22.9,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 3 from Thane (W) to Forest Office (5 stops) toward Lokmanya Nagar",
+       "depart": "2026-12-09T11:35:00Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus A-494 from Forest Office to Huma Cinema (Kanjurmarg-W) (21 stops) toward Ghatkopar Bus Station",
+       "depart": "2026-12-09T11:45:43Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 303 from Huma Cinema (Kanjurmarg-W) to Citi Bank (BKC) (24 stops) toward Bandra (E) Bus Station",
+       "depart": "2026-12-09T12:30:56Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      }
+     ]
+    }
+   ],
+   "fastest": "Bike",
+   "trains": [],
+   "train_pair": {
+    "from": "Thane",
+    "to": "Dadar"
+   },
+   "weather": {
+    "temp_c": 31.2,
+    "rain_mm": 0.0
+   }
+  },
+  {
+   "id": "panvelkar-estate-greenford-badlapursies--3147",
+   "name": "Home To SIES Clg",
+   "origin": "Panvelkar estate Greenford, Badlapur",
+   "destination": "SIES Graduate School of Technology, nerul",
+   "depart_time": "07:00",
+   "options": [
+    {
+     "mode": "two_wheeler",
+     "label": "Bike",
+     "minutes": 83,
+     "no_traffic_minutes": 89,
+     "delay_minutes": 0,
+     "km": 40.2,
+     "steps": []
+    },
+    {
+     "mode": "drive",
+     "label": "Car",
+     "minutes": 97,
+     "no_traffic_minutes": 90,
+     "delay_minutes": 7,
+     "km": 39.7,
+     "steps": []
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 1)",
+     "minutes": 159,
+     "no_traffic_minutes": 159,
+     "delay_minutes": 0,
+     "km": 40.3,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 7 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 046 AC from Veer Savarkar Chowk to Turbhe Naka (52 stops) toward Vashi Railway Station-3",
+       "depart": "2026-12-09T11:01:41Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 017 AC from Turbhe Naka to Chhatrapati Shivaji Maharaj Chowk (5 stops) toward Nerul Railway Station (E)",
+       "depart": "2026-12-09T13:12:34Z"
+      }
+     ]
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 3)",
+     "minutes": 162,
+     "no_traffic_minutes": 162,
+     "delay_minutes": 0,
+     "km": 40.4,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 7 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 046 AC from Veer Savarkar Chowk to Lipi Computers (41 stops) toward Vashi Railway Station-3",
+       "depart": "2026-12-09T11:01:41Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 061 AC from Lipi Computers to Juinagar Railway Station (18 stops) toward Belapur Railway Station",
+       "depart": "2026-12-09T12:49:40Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 020 AC from Juinagar Railway Station to Chhatrapati Shivaji Maharaj Chowk (3 stops) toward Nerul Sector 46& 48",
+       "depart": "2026-12-09T13:20:07Z"
+      }
+     ]
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 2)",
+     "minutes": 163,
+     "no_traffic_minutes": 163,
+     "delay_minutes": 0,
+     "km": 40.4,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 7 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 046 AC from Veer Savarkar Chowk to Indira Nagar (51 stops) toward Vashi Railway Station-3",
+       "depart": "2026-12-09T11:01:41Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 024 AC from Indira Nagar to Nerul L.P. (8 stops) toward Panvel Railway Station",
+       "depart": "2026-12-09T13:06:16Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 6 min",
+       "depart": ""
+      }
+     ]
+    }
+   ],
+   "fastest": "Bike",
+   "trains": [],
+   "train_pair": null,
+   "weather": {
+    "temp_c": 34.2,
+    "rain_mm": 0.0
+   }
+  }
+ ],
+ "generated_at": "2026-12-09T16:13+05:30"
+}
