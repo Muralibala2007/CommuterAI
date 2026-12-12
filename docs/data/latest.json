@@ -1,190 +1,38 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "routes": [
   {
-   "id": "home-office",
-   "name": "Home to office",
-   "origin": "Thane Railway Station, Thane, Maharashtra",
-   "destination": "Bandra Kurla Complex, Mumbai",
-   "depart_time": "08:30",
-   "options": [
-    {
-     "mode": "two_wheeler",
-     "label": "Bike",
-     "minutes": 47,
-     "no_traffic_minutes": 43,
-     "delay_minutes": 4,
-     "km": 20.8,
-     "steps": []
-    },
-    {
-     "mode": "drive",
-     "label": "Car",
-     "minutes": 52,
-     "no_traffic_minutes": 42,
-     "delay_minutes": 10,
-     "km": 23.5,
-     "steps": []
-    },
-    {
-     "mode": "transit",
-     "label": "Bus / Train (option 2)",
-     "minutes": 105,
-     "no_traffic_minutes": 105,
-     "delay_minutes": 0,
-     "km": 25.3,
-     "steps": [
-      {
-       "type": "walk",
-       "text": "Walk 2 min",
-       "depart": ""
-      },
-      {
-       "type": "walk",
-       "text": "Walk 3 min",
-       "depart": ""
-      },
-      {
-       "type": "bus",
-       "text": "Bus 53AC from Thane (W) to Aaykar Bhavan (4 stops) toward Nagla Bundar",
-       "depart": "2026-12-11T14:55:00Z"
-      },
-      {
-       "type": "bus",
-       "text": "Bus A-492 from Marathon Chowk (Teen Hath Naka) to Gandhi Nagar (12 stops) toward Majas Depot",
-       "depart": "2026-12-11T15:05:10Z"
-      },
-      {
-       "type": "bus",
-       "text": "Bus 303 from Gandhi Nagar (Kanjurmarg) to Citi Bank (BKC) (23 stops) toward Bandra (E) Bus Station",
-       "depart": "2026-12-11T15:45:51Z"
-      },
-      {
-       "type": "walk",
-       "text": "Walk 2 min",
-       "depart": ""
-      }
-     ]
-    },
-    {
-     "mode": "transit",
-     "label": "Bus / Train (option 1)",
-     "minutes": 108,
-     "no_traffic_minutes": 108,
-     "delay_minutes": 0,
-     "km": 21.7,
-     "steps": [
-      {
-       "type": "bus",
-       "text": "Bus 23 from Thane Railway Station to Forest Office (6 stops) toward Lokmanya Nagar",
-       "depart": "2026-12-11T14:50:05Z"
-      },
-      {
-       "type": "bus",
-       "text": "Bus A-499 from Forest Office to Asian Paints (13 stops) toward Ghatkopar Bus Station",
-       "depart": "2026-12-11T15:00:32Z"
-      },
-      {
-       "type": "bus",
-       "text": "Bus 303 from Asian Paints to Citi Bank (BKC) (34 stops) toward Bandra (E) Bus Station",
-       "depart": "2026-12-11T15:27:13Z"
-      },
-      {
-       "type": "walk",
-       "text": "Walk 2 min",
-       "depart": ""
-      }
-     ]
-    },
-    {
-     "mode": "transit",
-     "label": "Bus / Train (option 3)",
-     "minutes": 109,
-     "no_traffic_minutes": 109,
-     "delay_minutes": 0,
-     "km": 21.8,
-     "steps": [
-      {
-       "type": "walk",
-       "text": "Walk 2 min",
-       "depart": ""
-      },
-      {
-       "type": "walk",
-       "text": "Walk 3 min",
-       "depart": ""
-      },
-      {
-       "type": "bus",
-       "text": "Bus 23 from Thane (W) to Mulund Checknaka (9 stops) toward Lokmanya Nagar",
-       "depart": "2026-12-11T14:50:41Z"
-      },
-      {
-       "type": "walk",
-       "text": "Walk 3 min",
-       "depart": ""
-      },
-      {
-       "type": "bus",
-       "text": "Bus A-469 from Maharana Pratap Chowk (Mulund Check Naka-W) to Huma Cinema (Kanjurmarg-W) (17 stops) toward Goregaon or Oshiwara Depot",
-       "depart": "2026-12-11T15:10:00Z"
-      },
-      {
-       "type": "bus",
-       "text": "Bus 303 from Huma Cinema (Kanjurmarg-W) to Citi Bank (BKC) (24 stops) toward Bandra (E) Bus Station",
-       "depart": "2026-12-11T15:43:30Z"
-      },
-      {
-       "type": "walk",
-       "text": "Walk 2 min",
-       "depart": ""
-      }
-     ]
-    }
-   ],
-   "fastest": "Bike",
-   "trains": [],
-   "train_pair": {
-    "from": "Thane",
-    "to": "Dadar"
-   },
-   "weather": {
-    "temp_c": 25.8,
-    "rain_mm": 0.0
-   }
-  },
-  {
-   "id": "panvelkar-estate-greenford-badlapursies--3147",
-   "name": "Home To SIES Clg",
+   "id": "panvelkar-estate-greenford-badlapurchhat-5693",
+   "name": "Home to Airport",
    "origin": "Panvelkar estate Greenford, Badlapur",
-   "destination": "SIES Graduate School of Technology, nerul",
-   "depart_time": "07:00",
+   "destination": "Chhatrapati Shivaji maharaj International Airport, Andheri",
+   "depart_time": "10:30",
    "options": [
     {
      "mode": "two_wheeler",
      "label": "Bike",
-     "minutes": 85,
-     "no_traffic_minutes": 88,
+     "minutes": 129,
+     "no_traffic_minutes": 128,
      "delay_minutes": 0,
-     "km": 40.2,
+     "km": 53.6,
      "steps": []
     },
     {
      "mode": "drive",
      "label": "Car",
-     "minutes": 90,
-     "no_traffic_minutes": 89,
-     "delay_minutes": 1,
-     "km": 39.7,
+     "minutes": 154,
+     "no_traffic_minutes": 128,
+     "delay_minutes": 26,
+     "km": 53.6,
      "steps": []
     },
     {
      "mode": "transit",
      "label": "Bus / Train (option 1)",
-     "minutes": 157,
-     "no_traffic_minutes": 157,
+     "minutes": 217,
+     "no_traffic_minutes": 217,
      "delay_minutes": 0,
-     "km": 39.8,
+     "km": 57.6,
      "steps": [
       {
        "type": "walk",
@@ -203,27 +51,82 @@
       },
       {
        "type": "bus",
-       "text": "Bus 047 from Veer Savarkar Chowk to Turbhe Naka (51 stops) toward Vashi Cum Commercial Compkex",
-       "depart": "2026-12-11T14:51:41Z"
+       "text": "Bus 047 from Veer Savarkar Chowk to Mahape Junction (41 stops) toward Vashi Cum Commercial Compkex",
+       "depart": "2026-12-12T14:51:41Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 8 min",
+       "depart": ""
       },
       {
        "type": "bus",
-       "text": "Bus 020 AC from Turbhe Naka to Chhatrapati Shivaji Maharaj Chowk (5 stops) toward Nerul Sector 46& 48",
-       "depart": "2026-12-11T17:00:23Z"
+       "text": "Bus A-525 from Millennium Business Park to Shipping Corporation (31 stops) toward Majas Depot",
+       "depart": "2026-12-12T16:49:11Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus A-424 from Shipping Corporation to Marol Naka or Mata Ramabai Ambedkar Chowk (11 stops) toward Goregaon or Oshiwara Depot",
+       "depart": "2026-12-12T17:44:45Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 308 from Marol Naka or Mata Ramabai Ambedkar Chowk to Chhatrapati Shivaji International Airport (Sahar) (3 stops) toward Majas Depot",
+       "depart": "2026-12-12T18:05:37Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
       }
      ]
     },
     {
      "mode": "transit",
-     "label": "Bus / Train (option 3)",
-     "minutes": 158,
-     "no_traffic_minutes": 158,
+     "label": "Bus / Train (option 2)",
+     "minutes": 223,
+     "no_traffic_minutes": 223,
      "delay_minutes": 0,
-     "km": 40.3,
+     "km": 57.5,
      "steps": [
       {
        "type": "walk",
        "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 7 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 047 from Veer Savarkar Chowk to Mahape Junction (41 stops) toward Vashi Cum Commercial Compkex",
+       "depart": "2026-12-12T14:51:41Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 8 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus A-525 from Millennium Business Park to Shipping Corporation (31 stops) toward Majas Depot",
+       "depart": "2026-12-12T16:49:11Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus A-424 from Shipping Corporation to Marol Naka or Mata Ramabai Ambedkar Chowk (11 stops) toward Goregaon or Oshiwara Depot",
+       "depart": "2026-12-12T17:44:45Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 10 min",
        "depart": ""
       },
       {
@@ -233,33 +136,23 @@
       },
       {
        "type": "walk",
-       "text": "Walk 6 min",
-       "depart": ""
-      },
-      {
-       "type": "walk",
        "text": "Walk 3 min",
        "depart": ""
       },
       {
-       "type": "bus",
-       "text": "Bus 046 from Badlapur Fire Brigade Center to Turbhe Naka (61 stops) toward Vashi Cum Commercial Compkex",
-       "depart": "2026-12-11T15:00:00Z"
-      },
-      {
-       "type": "bus",
-       "text": "Bus 020 AC from Turbhe Naka to Chhatrapati Shivaji Maharaj Chowk (5 stops) toward Nerul Sector 46& 48",
-       "depart": "2026-12-11T17:10:23Z"
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
       }
      ]
     },
     {
      "mode": "transit",
-     "label": "Bus / Train (option 2)",
-     "minutes": 159,
-     "no_traffic_minutes": 159,
+     "label": "Bus / Train (option 3)",
+     "minutes": 225,
+     "no_traffic_minutes": 225,
      "delay_minutes": 0,
-     "km": 40.2,
+     "km": 58.0,
      "steps": [
       {
        "type": "walk",
@@ -278,13 +171,33 @@
       },
       {
        "type": "bus",
-       "text": "Bus 047 from Veer Savarkar Chowk to Turbhe Naka (51 stops) toward Vashi Cum Commercial Compkex",
-       "depart": "2026-12-11T14:51:41Z"
+       "text": "Bus 046 AC from Veer Savarkar Chowk to Mahape Junction (42 stops) toward Vashi Cum Commercial Compkex",
+       "depart": "2026-12-12T15:16:41Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 8 min",
+       "depart": ""
       },
       {
        "type": "bus",
-       "text": "Bus 017 from Turbhe Naka to Chhatrapati Shivaji Maharaj Chowk (5 stops) toward Nerul Railway Station (East)",
-       "depart": "2026-12-11T17:02:10Z"
+       "text": "Bus A-525 from Millennium Business Park to Ramashram (Powai) (30 stops) toward Majas Depot",
+       "depart": "2026-12-12T17:15:52Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 398 LTD from Ramashram (Powai) to Mittal Estate (Marol) (7 stops) toward Dindoshi Depot",
+       "depart": "2026-12-12T18:16:52Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 308 from Mittal Estate (Marol) to Chhatrapati Shivaji International Airport (Sahar) (4 stops) toward Majas Depot",
+       "depart": "2026-12-12T18:37:22Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
       }
      ]
     }
@@ -293,10 +206,10 @@
    "trains": [],
    "train_pair": null,
    "weather": {
-    "temp_c": 26.9,
+    "temp_c": 26.0,
     "rain_mm": 0.0
    }
   }
  ],
- "generated_at": "2026-12-11T20:01+05:30"
+ "generated_at": "2026-12-12T19:51+05:30"
 }

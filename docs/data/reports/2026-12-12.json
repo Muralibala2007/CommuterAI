@@ -1,0 +1,215 @@
+{
+ "date": "2026-12-12",
+ "routes": [
+  {
+   "id": "panvelkar-estate-greenford-badlapurchhat-5693",
+   "name": "Home to Airport",
+   "origin": "Panvelkar estate Greenford, Badlapur",
+   "destination": "Chhatrapati Shivaji maharaj International Airport, Andheri",
+   "depart_time": "10:30",
+   "options": [
+    {
+     "mode": "two_wheeler",
+     "label": "Bike",
+     "minutes": 129,
+     "no_traffic_minutes": 128,
+     "delay_minutes": 0,
+     "km": 53.6,
+     "steps": []
+    },
+    {
+     "mode": "drive",
+     "label": "Car",
+     "minutes": 154,
+     "no_traffic_minutes": 128,
+     "delay_minutes": 26,
+     "km": 53.6,
+     "steps": []
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 1)",
+     "minutes": 217,
+     "no_traffic_minutes": 217,
+     "delay_minutes": 0,
+     "km": 57.6,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 7 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 047 from Veer Savarkar Chowk to Mahape Junction (41 stops) toward Vashi Cum Commercial Compkex",
+       "depart": "2026-12-12T14:51:41Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 8 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus A-525 from Millennium Business Park to Shipping Corporation (31 stops) toward Majas Depot",
+       "depart": "2026-12-12T16:49:11Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus A-424 from Shipping Corporation to Marol Naka or Mata Ramabai Ambedkar Chowk (11 stops) toward Goregaon or Oshiwara Depot",
+       "depart": "2026-12-12T17:44:45Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 308 from Marol Naka or Mata Ramabai Ambedkar Chowk to Chhatrapati Shivaji International Airport (Sahar) (3 stops) toward Majas Depot",
+       "depart": "2026-12-12T18:05:37Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      }
+     ]
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 2)",
+     "minutes": 223,
+     "no_traffic_minutes": 223,
+     "delay_minutes": 0,
+     "km": 57.5,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 7 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 047 from Veer Savarkar Chowk to Mahape Junction (41 stops) toward Vashi Cum Commercial Compkex",
+       "depart": "2026-12-12T14:51:41Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 8 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus A-525 from Millennium Business Park to Shipping Corporation (31 stops) toward Majas Depot",
+       "depart": "2026-12-12T16:49:11Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus A-424 from Shipping Corporation to Marol Naka or Mata Ramabai Ambedkar Chowk (11 stops) toward Goregaon or Oshiwara Depot",
+       "depart": "2026-12-12T17:44:45Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 10 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      }
+     ]
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 3)",
+     "minutes": 225,
+     "no_traffic_minutes": 225,
+     "delay_minutes": 0,
+     "km": 58.0,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 7 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 046 AC from Veer Savarkar Chowk to Mahape Junction (42 stops) toward Vashi Cum Commercial Compkex",
+       "depart": "2026-12-12T15:16:41Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 8 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus A-525 from Millennium Business Park to Ramashram (Powai) (30 stops) toward Majas Depot",
+       "depart": "2026-12-12T17:15:52Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 398 LTD from Ramashram (Powai) to Mittal Estate (Marol) (7 stops) toward Dindoshi Depot",
+       "depart": "2026-12-12T18:16:52Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 308 from Mittal Estate (Marol) to Chhatrapati Shivaji International Airport (Sahar) (4 stops) toward Majas Depot",
+       "depart": "2026-12-12T18:37:22Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      }
+     ]
+    }
+   ],
+   "fastest": "Bike",
+   "trains": [],
+   "train_pair": null,
+   "weather": {
+    "temp_c": 26.0,
+    "rain_mm": 0.0
+   }
+  }
+ ],
+ "generated_at": "2026-12-12T19:51+05:30"
+}
