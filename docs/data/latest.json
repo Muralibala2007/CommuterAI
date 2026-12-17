@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "routes": [
   {
    "id": "home-office",
@@ -11,38 +11,43 @@
     {
      "mode": "two_wheeler",
      "label": "Bike",
-     "minutes": 40,
+     "minutes": 43,
      "no_traffic_minutes": 42,
-     "delay_minutes": 0,
+     "delay_minutes": 1,
      "km": 20.8,
      "steps": []
     },
     {
      "mode": "drive",
      "label": "Car",
-     "minutes": 44,
-     "no_traffic_minutes": 44,
-     "delay_minutes": 0,
-     "km": 20.6,
+     "minutes": 51,
+     "no_traffic_minutes": 43,
+     "delay_minutes": 7,
+     "km": 23.6,
      "steps": []
     },
     {
      "mode": "transit",
-     "label": "Bus / Train (option 2)",
-     "minutes": 90,
-     "no_traffic_minutes": 90,
+     "label": "Bus / Train (option 1)",
+     "minutes": 116,
+     "no_traffic_minutes": 116,
      "delay_minutes": 0,
-     "km": 23.0,
+     "km": 21.7,
      "steps": [
       {
        "type": "bus",
-       "text": "Bus A-700 from Thane Station (E) to Dnyansadhana College or Kopari (4 stops) toward Magathane Depot",
-       "depart": "2026-12-16T12:21:00Z"
+       "text": "Bus 43 from Thane Railway Station to Forest Office (6 stops) toward Kisan Nagar",
+       "depart": "2026-12-17T05:41:16Z"
       },
       {
        "type": "bus",
-       "text": "Bus 126 from Dnyansadhana College or Kopari to MMRDA Grounds (26 stops) toward Reserve Bank of India",
-       "depart": "2026-12-16T12:34:26Z"
+       "text": "Bus A-499 from Forest Office to Huma Cinema (Kanjurmarg-W) (21 stops) toward Ghatkopar Bus Station",
+       "depart": "2026-12-17T05:51:09Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 303 from Huma Cinema (Kanjurmarg-W) to Citi Bank (BKC) (24 stops) toward Bandra (E) Bus Station",
+       "depart": "2026-12-17T06:40:56Z"
       },
       {
        "type": "walk",
@@ -53,26 +58,31 @@
     },
     {
      "mode": "transit",
-     "label": "Bus / Train (option 1)",
-     "minutes": 109,
-     "no_traffic_minutes": 109,
+     "label": "Bus / Train (option 2)",
+     "minutes": 119,
+     "no_traffic_minutes": 119,
      "delay_minutes": 0,
-     "km": 25.4,
+     "km": 22.3,
      "steps": [
       {
-       "type": "bus",
-       "text": "Bus A-700 from Thane Station (E) to Dnyansadhana College or Kopari (4 stops) toward Magathane Depot",
-       "depart": "2026-12-16T11:37:00Z"
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
       },
       {
        "type": "bus",
-       "text": "Bus A-492 from Dnyansadhana College or Kopari to Gandhi Nagar (11 stops) toward Majas Depot",
-       "depart": "2026-12-16T11:49:51Z"
+       "text": "Bus 29 from Gavdevi Mandir (Thane) to Forest Office (7 stops) toward Mira Road",
+       "depart": "2026-12-17T05:40:00Z"
       },
       {
        "type": "bus",
-       "text": "Bus 303 from Gandhi Nagar (Kanjurmarg) to Citi Bank (BKC) (23 stops) toward Bandra (E) Bus Station",
-       "depart": "2026-12-16T12:33:24Z"
+       "text": "Bus A-499 from Forest Office to Asian Paints (13 stops) toward Ghatkopar Bus Station",
+       "depart": "2026-12-17T05:51:09Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 303 from Asian Paints to Citi Bank (BKC) (34 stops) toward Bandra (E) Bus Station",
+       "depart": "2026-12-17T06:23:59Z"
       },
       {
        "type": "walk",
@@ -84,10 +94,10 @@
     {
      "mode": "transit",
      "label": "Bus / Train (option 3)",
-     "minutes": 111,
-     "no_traffic_minutes": 111,
+     "minutes": 127,
+     "no_traffic_minutes": 127,
      "delay_minutes": 0,
-     "km": 22.9,
+     "km": 24.8,
      "steps": [
       {
        "type": "walk",
@@ -96,13 +106,23 @@
       },
       {
        "type": "bus",
-       "text": "Bus 150 from Shree Gaondevi Mandir to Van Bhavan (7 stops) toward Thane (E)",
-       "depart": "2026-12-16T12:00:25Z"
+       "text": "Bus 150 from Shree Gaondevi Mandir to Anand Nagar (Kopri) (6 stops) toward Thane (E)",
+       "depart": "2026-12-17T05:30:25Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
       },
       {
        "type": "bus",
-       "text": "Bus 126 from Kopri Village to MMRDA Grounds (25 stops) toward Reserve Bank of India",
-       "depart": "2026-12-16T12:36:54Z"
+       "text": "Bus A-492 from Anand Nagar or Kopri to Gandhi Nagar (10 stops) toward Majas Depot",
+       "depart": "2026-12-17T06:00:41Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 303 from Gandhi Nagar (Kanjurmarg) to Citi Bank (BKC) (23 stops) toward Bandra (E) Bus Station",
+       "depart": "2026-12-17T06:43:24Z"
       },
       {
        "type": "walk",
@@ -119,7 +139,7 @@
     "to": "Dadar"
    },
    "weather": {
-    "temp_c": 28.6,
+    "temp_c": 28.3,
     "rain_mm": 0.0
    }
   },
@@ -133,28 +153,28 @@
     {
      "mode": "two_wheeler",
      "label": "Bike",
-     "minutes": 97,
+     "minutes": 84,
      "no_traffic_minutes": 89,
-     "delay_minutes": 7,
+     "delay_minutes": 0,
      "km": 39.7,
      "steps": []
     },
     {
      "mode": "drive",
      "label": "Car",
-     "minutes": 114,
+     "minutes": 96,
      "no_traffic_minutes": 89,
-     "delay_minutes": 25,
+     "delay_minutes": 6,
      "km": 39.7,
      "steps": []
     },
     {
      "mode": "transit",
      "label": "Bus / Train (option 1)",
-     "minutes": 161,
-     "no_traffic_minutes": 161,
+     "minutes": 157,
+     "no_traffic_minutes": 157,
      "delay_minutes": 0,
-     "km": 41.4,
+     "km": 40.4,
      "steps": [
       {
        "type": "walk",
@@ -173,61 +193,56 @@
       },
       {
        "type": "bus",
-       "text": "Bus 046 AC from Veer Savarkar Chowk to Indira Nagar (51 stops) toward Vashi Railway Station-3",
-       "depart": "2026-12-16T11:53:41Z"
+       "text": "Bus 046 AC from Veer Savarkar Chowk to Turbhe Naka (52 stops) toward Vashi Railway Station-3",
+       "depart": "2026-12-17T06:06:41Z"
       },
       {
        "type": "bus",
-       "text": "Bus 013 AC from Indira Nagar to Chhatrapati Shivaji Maharaj Chowk (17 stops) toward Nerul Railway Station (East)",
-       "depart": "2026-12-16T14:02:16Z"
-      }
-     ]
-    },
-    {
-     "mode": "transit",
-     "label": "Bus / Train (option 3)",
-     "minutes": 162,
-     "no_traffic_minutes": 162,
-     "delay_minutes": 0,
-     "km": 40.6,
-     "steps": [
-      {
-       "type": "walk",
-       "text": "Walk 3 min",
-       "depart": ""
-      },
-      {
-       "type": "walk",
-       "text": "Walk 7 min",
-       "depart": ""
-      },
-      {
-       "type": "walk",
-       "text": "Walk 4 min",
-       "depart": ""
-      },
-      {
-       "type": "bus",
-       "text": "Bus 046 AC from Veer Savarkar Chowk to CIDCO Water Supply (38 stops) toward Vashi Railway Station-3",
-       "depart": "2026-12-16T11:53:41Z"
-      },
-      {
-       "type": "bus",
-       "text": "Bus 061 AC from CIDCO Water Supply to Nerul L.P. (24 stops) toward Belapur Railway Station",
-       "depart": "2026-12-16T13:30:40Z"
-      },
-      {
-       "type": "walk",
-       "text": "Walk 6 min",
-       "depart": ""
+       "text": "Bus 020 AC from Turbhe Naka to Chhatrapati Shivaji Maharaj Chowk (5 stops) toward Nerul Sector 46& 48",
+       "depart": "2026-12-17T08:15:23Z"
       }
      ]
     },
     {
      "mode": "transit",
      "label": "Bus / Train (option 2)",
-     "minutes": 167,
-     "no_traffic_minutes": 167,
+     "minutes": 161,
+     "no_traffic_minutes": 161,
+     "delay_minutes": 0,
+     "km": 40.7,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 7 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 046 AC from Veer Savarkar Chowk to Turbhe Naka (52 stops) toward Vashi Railway Station-3",
+       "depart": "2026-12-17T06:06:41Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 017 AC from Turbhe Naka to S.I.E.S College (Nerul) (6 stops) toward Nerul Railway Station (E)",
+       "depart": "2026-12-17T08:17:34Z"
+      }
+     ]
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 3)",
+     "minutes": 164,
+     "no_traffic_minutes": 164,
      "delay_minutes": 0,
      "km": 40.5,
      "steps": [
@@ -249,12 +264,12 @@
       {
        "type": "bus",
        "text": "Bus 046 AC from Veer Savarkar Chowk to Turbhe Naka (52 stops) toward Vashi Railway Station-3",
-       "depart": "2026-12-16T11:53:41Z"
+       "depart": "2026-12-17T06:06:41Z"
       },
       {
        "type": "bus",
        "text": "Bus 017 from Turbhe Naka to Chhatrapati Shivaji Maharaj Chowk (5 stops) toward Nerul Railway Station (East)",
-       "depart": "2026-12-16T14:12:10Z"
+       "depart": "2026-12-17T08:22:10Z"
       }
      ]
     }
@@ -263,10 +278,10 @@
    "trains": [],
    "train_pair": null,
    "weather": {
-    "temp_c": 31.1,
+    "temp_c": 28.1,
     "rain_mm": 0.0
    }
   }
  ],
- "generated_at": "2026-12-16T17:00+05:30"
+ "generated_at": "2026-12-17T10:52+05:30"
 }
