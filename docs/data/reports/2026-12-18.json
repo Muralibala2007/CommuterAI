@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-18",
+ "routes": [
+  {
+   "id": "home-office",
+   "name": "Home to office",
+   "origin": "Thane Railway Station, Thane, Maharashtra",
+   "destination": "Bandra Kurla Complex, Mumbai",
+   "depart_time": "08:30",
+   "options": [
+    {
+     "mode": "two_wheeler",
+     "label": "Bike",
+     "minutes": 46,
+     "no_traffic_minutes": 42,
+     "delay_minutes": 4,
+     "km": 20.8,
+     "steps": []
+    },
+    {
+     "mode": "drive",
+     "label": "Car",
+     "minutes": 54,
+     "no_traffic_minutes": 42,
+     "delay_minutes": 12,
+     "km": 20.8,
+     "steps": []
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 1)",
+     "minutes": 78,
+     "no_traffic_minutes": 78,
+     "delay_minutes": 0,
+     "km": 28.8,
+     "steps": [
+      {
+       "type": "bus",
+       "text": "Bus A-700 from Thane Station (E) to Pachpakhadi/Louis Wadi (6 stops) toward Magathane Depot",
+       "depart": "2026-12-18T05:00:00Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus Cityflo from \u09b2\u09cc\u0987\u09b8\u09cd\u09ac\u09be\u09a6\u09c0 to Fire Station (7 stops) toward BKC",
+       "depart": "2026-12-18T05:17:59Z"
+      }
+     ]
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 2)",
+     "minutes": 79,
+     "no_traffic_minutes": 79,
+     "delay_minutes": 0,
+     "km": 25.3,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 150 from Shree Gaondevi Mandir to Anand Nagar (Kopri) (6 stops) toward Thane (E)",
+       "depart": "2026-12-18T05:00:25Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus Cityflo from Hari Om Nagar to Fire Station (6 stops) toward BKC",
+       "depart": "2026-12-18T05:21:59Z"
+      }
+     ]
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 3)",
+     "minutes": 81,
+     "no_traffic_minutes": 81,
+     "delay_minutes": 0,
+     "km": 28.9,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 65AC from Gavdevi Mandir (Thane) to Pachpakhadi/Louis Wadi (5 stops) toward Borivali",
+       "depart": "2026-12-18T05:00:00Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus Cityflo from \u09b2\u09cc\u0987\u09b8\u09cd\u09ac\u09be\u09a6\u09c0 to Fire Station (7 stops) toward BKC",
+       "depart": "2026-12-18T05:17:59Z"
+      }
+     ]
+    }
+   ],
+   "fastest": "Bike",
+   "trains": [],
+   "train_pair": {
+    "from": "Thane",
+    "to": "Dadar"
+   },
+   "weather": {
+    "temp_c": 26.5,
+    "rain_mm": 0.0
+   }
+  },
+  {
+   "id": "panvelkar-estate-greenford-badlapursies--3147",
+   "name": "Home To SIES Clg",
+   "origin": "Panvelkar estate Greenford, Badlapur",
+   "destination": "SIES Graduate School of Technology, nerul",
+   "depart_time": "07:00",
+   "options": [
+    {
+     "mode": "two_wheeler",
+     "label": "Bike",
+     "minutes": 87,
+     "no_traffic_minutes": 89,
+     "delay_minutes": 0,
+     "km": 39.7,
+     "steps": []
+    },
+    {
+     "mode": "drive",
+     "label": "Car",
+     "minutes": 98,
+     "no_traffic_minutes": 97,
+     "delay_minutes": 1,
+     "km": 46.3,
+     "steps": []
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 1)",
+     "minutes": 157,
+     "no_traffic_minutes": 157,
+     "delay_minutes": 0,
+     "km": 40.3,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 7 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 046 AC from Veer Savarkar Chowk to Turbhe Naka (52 stops) toward Vashi Railway Station-3",
+       "depart": "2026-12-18T06:06:41Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 020 AC from Turbhe Naka to Chhatrapati Shivaji Maharaj Chowk (5 stops) toward Nerul Sector 46& 48",
+       "depart": "2026-12-18T08:15:23Z"
+      }
+     ]
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 2)",
+     "minutes": 161,
+     "no_traffic_minutes": 161,
+     "delay_minutes": 0,
+     "km": 40.6,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 7 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 046 AC from Veer Savarkar Chowk to Turbhe Naka (52 stops) toward Vashi Railway Station-3",
+       "depart": "2026-12-18T06:06:41Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 017 AC from Turbhe Naka to S.I.E.S College (Nerul) (6 stops) toward Nerul Railway Station (E)",
+       "depart": "2026-12-18T08:17:34Z"
+      }
+     ]
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 3)",
+     "minutes": 164,
+     "no_traffic_minutes": 164,
+     "delay_minutes": 0,
+     "km": 40.4,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 7 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 046 AC from Veer Savarkar Chowk to Turbhe Naka (52 stops) toward Vashi Railway Station-3",
+       "depart": "2026-12-18T06:06:41Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 017 from Turbhe Naka to Chhatrapati Shivaji Maharaj Chowk (5 stops) toward Nerul Railway Station (East)",
+       "depart": "2026-12-18T08:22:10Z"
+      }
+     ]
+    }
+   ],
+   "fastest": "Bike",
+   "trains": [],
+   "train_pair": null,
+   "weather": {
+    "temp_c": 27.0,
+    "rain_mm": 0.0
+   }
+  }
+ ],
+ "generated_at": "2026-12-18T10:18+05:30"
+}
