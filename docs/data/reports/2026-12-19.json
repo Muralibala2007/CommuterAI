@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-19",
+ "routes": [
+  {
+   "id": "panvelkar-estate-greenford-badlapurchhat-5693",
+   "name": "Home to Airport",
+   "origin": "Panvelkar estate Greenford, Badlapur",
+   "destination": "Chhatrapati Shivaji maharaj International Airport, Andheri",
+   "depart_time": "10:30",
+   "options": [
+    {
+     "mode": "two_wheeler",
+     "label": "Bike",
+     "minutes": 118,
+     "no_traffic_minutes": 128,
+     "delay_minutes": 0,
+     "km": 53.7,
+     "steps": []
+    },
+    {
+     "mode": "drive",
+     "label": "Car",
+     "minutes": 135,
+     "no_traffic_minutes": 128,
+     "delay_minutes": 7,
+     "km": 53.7,
+     "steps": []
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 1)",
+     "minutes": 230,
+     "no_traffic_minutes": 230,
+     "delay_minutes": 0,
+     "km": 62.2,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 7 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 046 AC from Veer Savarkar Chowk to Mahape Junction (42 stops) toward Vashi Railway Station-3",
+       "depart": "2026-12-19T06:06:41Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 8 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus A-525 from Millennium Business Park to Seepz Village or Reliance Energy Training Centre (36 stops) toward Majas Depot",
+       "depart": "2026-12-19T08:01:35Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 9 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 6 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      },
+      {
+       "type": "metro",
+       "text": "Metro Line 3 from Aarey JVLR to CSMI Airport-T1 (6 stops) toward Cuffe Parade",
+       "depart": "2026-12-19T09:30:00Z"
+      }
+     ]
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 2)",
+     "minutes": 239,
+     "no_traffic_minutes": 239,
+     "delay_minutes": 0,
+     "km": 56.5,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 7 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 046 AC from Veer Savarkar Chowk to Mahape Junction (42 stops) toward Vashi Railway Station-3",
+       "depart": "2026-12-19T06:06:41Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 8 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 125AC from Millennium Business Park to Dr.Ambedkar Udyan or Powai (33 stops) toward Borivali",
+       "depart": "2026-12-19T08:17:28Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 382 LTD from Dr.Ambedkar Udyan or Powai to Chhatrapati Shivaji International Airport (Sahar) (14 stops) toward Sahar Cargo Complex",
+       "depart": "2026-12-19T09:26:43Z"
+      }
+     ]
+    },
+    {
+     "mode": "transit",
+     "label": "Bus / Train (option 3)",
+     "minutes": 243,
+     "no_traffic_minutes": 243,
+     "delay_minutes": 0,
+     "km": 67.6,
+     "steps": [
+      {
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 7 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus 046 AC from Veer Savarkar Chowk to A P M C Market (57 stops) toward Vashi Railway Station-3",
+       "depart": "2026-12-19T06:06:41Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus A-505 from A P M C Market to Dharavi T Junction or Tapase Chowk (31 stops) toward Santacruz Depot",
+       "depart": "2026-12-19T08:22:32Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      },
+      {
+       "type": "metro",
+       "text": "Metro Line 3 from \u09a7\u09be\u09b0\u09be\u09ad\u09bf to CSMI Airport-T1 (4 stops) toward Aarey JVLR",
+       "depart": "2026-12-19T09:45:51Z"
+      }
+     ]
+    }
+   ],
+   "fastest": "Bike",
+   "trains": [],
+   "train_pair": null,
+   "weather": {
+    "temp_c": 26.5,
+    "rain_mm": 0.0
+   }
+  }
+ ],
+ "generated_at": "2026-12-19T10:10+05:30"
+}

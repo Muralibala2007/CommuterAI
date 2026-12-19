@@ -1,180 +1,103 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "routes": [
   {
-   "id": "home-office",
-   "name": "Home to office",
-   "origin": "Thane Railway Station, Thane, Maharashtra",
-   "destination": "Bandra Kurla Complex, Mumbai",
-   "depart_time": "08:30",
+   "id": "panvelkar-estate-greenford-badlapurchhat-5693",
+   "name": "Home to Airport",
+   "origin": "Panvelkar estate Greenford, Badlapur",
+   "destination": "Chhatrapati Shivaji maharaj International Airport, Andheri",
+   "depart_time": "10:30",
    "options": [
     {
      "mode": "two_wheeler",
      "label": "Bike",
-     "minutes": 46,
-     "no_traffic_minutes": 42,
-     "delay_minutes": 4,
-     "km": 20.8,
+     "minutes": 118,
+     "no_traffic_minutes": 128,
+     "delay_minutes": 0,
+     "km": 53.7,
      "steps": []
     },
     {
      "mode": "drive",
      "label": "Car",
-     "minutes": 54,
-     "no_traffic_minutes": 42,
-     "delay_minutes": 12,
-     "km": 20.8,
+     "minutes": 135,
+     "no_traffic_minutes": 128,
+     "delay_minutes": 7,
+     "km": 53.7,
      "steps": []
     },
     {
      "mode": "transit",
      "label": "Bus / Train (option 1)",
-     "minutes": 78,
-     "no_traffic_minutes": 78,
+     "minutes": 230,
+     "no_traffic_minutes": 230,
      "delay_minutes": 0,
-     "km": 28.8,
+     "km": 62.2,
      "steps": [
       {
-       "type": "bus",
-       "text": "Bus A-700 from Thane Station (E) to Pachpakhadi/Louis Wadi (6 stops) toward Magathane Depot",
-       "depart": "2026-12-18T05:00:00Z"
+       "type": "walk",
+       "text": "Walk 3 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 7 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 4 min",
+       "depart": ""
       },
       {
        "type": "bus",
-       "text": "Bus Cityflo from \u09b2\u09cc\u0987\u09b8\u09cd\u09ac\u09be\u09a6\u09c0 to Fire Station (7 stops) toward BKC",
-       "depart": "2026-12-18T05:17:59Z"
-      }
-     ]
-    },
-    {
-     "mode": "transit",
-     "label": "Bus / Train (option 2)",
-     "minutes": 79,
-     "no_traffic_minutes": 79,
-     "delay_minutes": 0,
-     "km": 25.3,
-     "steps": [
+       "text": "Bus 046 AC from Veer Savarkar Chowk to Mahape Junction (42 stops) toward Vashi Railway Station-3",
+       "depart": "2026-12-19T06:06:41Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 8 min",
+       "depart": ""
+      },
+      {
+       "type": "bus",
+       "text": "Bus A-525 from Millennium Business Park to Seepz Village or Reliance Energy Training Centre (36 stops) toward Majas Depot",
+       "depart": "2026-12-19T08:01:35Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 9 min",
+       "depart": ""
+      },
+      {
+       "type": "walk",
+       "text": "Walk 6 min",
+       "depart": ""
+      },
       {
        "type": "walk",
        "text": "Walk 2 min",
        "depart": ""
       },
       {
-       "type": "bus",
-       "text": "Bus 150 from Shree Gaondevi Mandir to Anand Nagar (Kopri) (6 stops) toward Thane (E)",
-       "depart": "2026-12-18T05:00:25Z"
-      },
-      {
-       "type": "bus",
-       "text": "Bus Cityflo from Hari Om Nagar to Fire Station (6 stops) toward BKC",
-       "depart": "2026-12-18T05:21:59Z"
-      }
-     ]
-    },
-    {
-     "mode": "transit",
-     "label": "Bus / Train (option 3)",
-     "minutes": 81,
-     "no_traffic_minutes": 81,
-     "delay_minutes": 0,
-     "km": 28.9,
-     "steps": [
-      {
        "type": "walk",
-       "text": "Walk 4 min",
+       "text": "Walk 2 min",
        "depart": ""
       },
       {
-       "type": "bus",
-       "text": "Bus 65AC from Gavdevi Mandir (Thane) to Pachpakhadi/Louis Wadi (5 stops) toward Borivali",
-       "depart": "2026-12-18T05:00:00Z"
-      },
-      {
-       "type": "bus",
-       "text": "Bus Cityflo from \u09b2\u09cc\u0987\u09b8\u09cd\u09ac\u09be\u09a6\u09c0 to Fire Station (7 stops) toward BKC",
-       "depart": "2026-12-18T05:17:59Z"
-      }
-     ]
-    }
-   ],
-   "fastest": "Bike",
-   "trains": [],
-   "train_pair": {
-    "from": "Thane",
-    "to": "Dadar"
-   },
-   "weather": {
-    "temp_c": 26.5,
-    "rain_mm": 0.0
-   }
-  },
-  {
-   "id": "panvelkar-estate-greenford-badlapursies--3147",
-   "name": "Home To SIES Clg",
-   "origin": "Panvelkar estate Greenford, Badlapur",
-   "destination": "SIES Graduate School of Technology, nerul",
-   "depart_time": "07:00",
-   "options": [
-    {
-     "mode": "two_wheeler",
-     "label": "Bike",
-     "minutes": 87,
-     "no_traffic_minutes": 89,
-     "delay_minutes": 0,
-     "km": 39.7,
-     "steps": []
-    },
-    {
-     "mode": "drive",
-     "label": "Car",
-     "minutes": 98,
-     "no_traffic_minutes": 97,
-     "delay_minutes": 1,
-     "km": 46.3,
-     "steps": []
-    },
-    {
-     "mode": "transit",
-     "label": "Bus / Train (option 1)",
-     "minutes": 157,
-     "no_traffic_minutes": 157,
-     "delay_minutes": 0,
-     "km": 40.3,
-     "steps": [
-      {
-       "type": "walk",
-       "text": "Walk 3 min",
-       "depart": ""
-      },
-      {
-       "type": "walk",
-       "text": "Walk 7 min",
-       "depart": ""
-      },
-      {
-       "type": "walk",
-       "text": "Walk 4 min",
-       "depart": ""
-      },
-      {
-       "type": "bus",
-       "text": "Bus 046 AC from Veer Savarkar Chowk to Turbhe Naka (52 stops) toward Vashi Railway Station-3",
-       "depart": "2026-12-18T06:06:41Z"
-      },
-      {
-       "type": "bus",
-       "text": "Bus 020 AC from Turbhe Naka to Chhatrapati Shivaji Maharaj Chowk (5 stops) toward Nerul Sector 46& 48",
-       "depart": "2026-12-18T08:15:23Z"
+       "type": "metro",
+       "text": "Metro Line 3 from Aarey JVLR to CSMI Airport-T1 (6 stops) toward Cuffe Parade",
+       "depart": "2026-12-19T09:30:00Z"
       }
      ]
     },
     {
      "mode": "transit",
      "label": "Bus / Train (option 2)",
-     "minutes": 161,
-     "no_traffic_minutes": 161,
+     "minutes": 239,
+     "no_traffic_minutes": 239,
      "delay_minutes": 0,
-     "km": 40.6,
+     "km": 56.5,
      "steps": [
       {
        "type": "walk",
@@ -193,23 +116,33 @@
       },
       {
        "type": "bus",
-       "text": "Bus 046 AC from Veer Savarkar Chowk to Turbhe Naka (52 stops) toward Vashi Railway Station-3",
-       "depart": "2026-12-18T06:06:41Z"
+       "text": "Bus 046 AC from Veer Savarkar Chowk to Mahape Junction (42 stops) toward Vashi Railway Station-3",
+       "depart": "2026-12-19T06:06:41Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 8 min",
+       "depart": ""
       },
       {
        "type": "bus",
-       "text": "Bus 017 AC from Turbhe Naka to S.I.E.S College (Nerul) (6 stops) toward Nerul Railway Station (E)",
-       "depart": "2026-12-18T08:17:34Z"
+       "text": "Bus 125AC from Millennium Business Park to Dr.Ambedkar Udyan or Powai (33 stops) toward Borivali",
+       "depart": "2026-12-19T08:17:28Z"
+      },
+      {
+       "type": "bus",
+       "text": "Bus 382 LTD from Dr.Ambedkar Udyan or Powai to Chhatrapati Shivaji International Airport (Sahar) (14 stops) toward Sahar Cargo Complex",
+       "depart": "2026-12-19T09:26:43Z"
       }
      ]
     },
     {
      "mode": "transit",
      "label": "Bus / Train (option 3)",
-     "minutes": 164,
-     "no_traffic_minutes": 164,
+     "minutes": 243,
+     "no_traffic_minutes": 243,
      "delay_minutes": 0,
-     "km": 40.4,
+     "km": 67.6,
      "steps": [
       {
        "type": "walk",
@@ -228,13 +161,23 @@
       },
       {
        "type": "bus",
-       "text": "Bus 046 AC from Veer Savarkar Chowk to Turbhe Naka (52 stops) toward Vashi Railway Station-3",
-       "depart": "2026-12-18T06:06:41Z"
+       "text": "Bus 046 AC from Veer Savarkar Chowk to A P M C Market (57 stops) toward Vashi Railway Station-3",
+       "depart": "2026-12-19T06:06:41Z"
       },
       {
        "type": "bus",
-       "text": "Bus 017 from Turbhe Naka to Chhatrapati Shivaji Maharaj Chowk (5 stops) toward Nerul Railway Station (East)",
-       "depart": "2026-12-18T08:22:10Z"
+       "text": "Bus A-505 from A P M C Market to Dharavi T Junction or Tapase Chowk (31 stops) toward Santacruz Depot",
+       "depart": "2026-12-19T08:22:32Z"
+      },
+      {
+       "type": "walk",
+       "text": "Walk 2 min",
+       "depart": ""
+      },
+      {
+       "type": "metro",
+       "text": "Metro Line 3 from \u09a7\u09be\u09b0\u09be\u09ad\u09bf to CSMI Airport-T1 (4 stops) toward Aarey JVLR",
+       "depart": "2026-12-19T09:45:51Z"
       }
      ]
     }
@@ -243,10 +186,10 @@
    "trains": [],
    "train_pair": null,
    "weather": {
-    "temp_c": 27.0,
+    "temp_c": 26.5,
     "rain_mm": 0.0
    }
   }
  ],
- "generated_at": "2026-12-18T10:18+05:30"
+ "generated_at": "2026-12-19T10:10+05:30"
 }
